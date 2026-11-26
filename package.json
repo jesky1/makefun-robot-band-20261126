@@ -1,0 +1,1 @@
+{"description":"One funny robot band name plus its hit song, in a single line under 200 characters, for make.fun","license":"MIT","name":"makefun-robot-band-20261126","private":true,"scripts":{"start":"node main.ts","test":"node --test main.test.ts"},"type":"module","version":"1.0.0"}
